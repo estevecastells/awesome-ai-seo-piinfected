@@ -279,6 +279,7 @@ Tools dedicated to tracking how often your brand appears in AI assistant answers
 - **[Semrush AI Toolkit](https://www.semrush.com)** 🔴 — AI Overview tracking, integrated.
 - **[SE Ranking AI Search Tracker](https://seranking.com)** 🔴 — AI Overview + AI Mode tracking module.
 - **[Writesonic AI Optimizer](https://writesonic.com)** 🔴 — Content optimization for AI assistant citations.
+- **[LLM Pulse](https://llmpulse.ai)** 🔴 — All-in-one AI search platform tracking brand visibility, mentions, citations & share of voice across ChatGPT, Perplexity, Gemini & Google AI Overviews.
 
 ---
 
